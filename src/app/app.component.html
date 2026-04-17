@@ -1,0 +1,7 @@
+<h1>Lista de personas</h1>
+<p>{{ personas.length }}</p>
+<ul>
+  @for (p of personas; track p) {
+    <li>{{ p.nombre }}</li>
+  }
+</ul>
